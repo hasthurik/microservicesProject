@@ -1,5 +1,16 @@
 package com.example.enums;
 
 public enum ProductKey {
-    DC, CC, AC, IPO, PC, PENS, NS, INS, BS
+    DC("dc"),
+    CC("cc"),
+    AC("ac"),
+    IPO("ipo"),
+    PC("pc"),
+    PENS("pens"),
+    NS("ns"),
+    INS("ins"),
+    BS("bs");
+
+    ProductKey(String value) {
+    }
 }
